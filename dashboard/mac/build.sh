@@ -4,7 +4,8 @@ set -e
 cd "$(dirname "$0")"
 APP="build/ENTITY Guardian.app"
 rm -rf "$APP" build/icon.iconset && mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" build/icon.iconset
-swiftc -O main.swift -o "$APP/Contents/MacOS/ENTITY Guardian"
+for arch in arm64 x86_64; do swiftc -O -target $arch-apple-macos12 main.swift -o build/guardian-$arch; done
+lipo -create build/guardian-arm64 build/guardian-x86_64 -output "$APP/Contents/MacOS/ENTITY Guardian"
 for s in 16 32 128 256 512; do  # icon.png: the ENTITY mark, 1024 px
   sips -z $s $s icon.png --out build/icon.iconset/icon_${s}x${s}.png >/dev/null
   sips -z $((s * 2)) $((s * 2)) icon.png --out build/icon.iconset/icon_${s}x${s}@2x.png >/dev/null
