@@ -4,7 +4,7 @@
 **Tagline:** Predicts deadline risk on QNX, learns which service is slowing the brakes, sheds just that one, proves its own 95% bound, and hands off to an STM32 safety net in about 0.2 s.
 **Category:** Automotive & Mobility
 **Bonus prizes:** Best Use of QNX-specific Technologies · Best Codelab/Tutorial (codelab URL: https://github.com/kkjjkamal123/entity-guardian/tree/main/codelab)
-**Built with:** QNX 8.0 (QNX Everywhere image, native on-target clang), Raspberry Pi 5, STM32 NUCLEO-G474RE, C, arm-none-eabi-gcc, Python (dashboard server, matplotlib), Swift/WebKit (macOS app)
+**Built with:** QNX 8.0 (QNX Everywhere image, native on-target gcc), Raspberry Pi 5, STM32 NUCLEO-G474RE, C, arm-none-eabi-gcc, Python (dashboard server, matplotlib), Swift/WebKit (macOS app)
 
 ---
 
@@ -51,7 +51,7 @@ The 10 ms brake task met every deadline under every policy: QNX priorities held.
 | `ThreadCtl(_NTO_TCTL_RUNMASK)`: core isolation and emergency containment | `sdv_task.c`, `main.c` |
 | `SCHED_FIFO` priority design (60/50 critical, 45 guardian, 20–12 optional) | `qnx/scripts/run_demo.sh` |
 | `devctl(DCMD_PROC_TIDSTATUS)` on procnto's idle threads for system CPU load | `main.c` `cpu_util()` |
-| Built with `qcc -Vgcc_ntoaarch64le` from QNX SDP 8.0; runs on a Raspberry Pi 5 with QNX 8.0 | `qnx/Makefile` |
+| Built natively on the Pi with the QNX Everywhere image's gcc (`make -C qnx CC=gcc`); the Makefile is set up for `qcc -Vgcc_ntoaarch64le` cross-builds from QNX SDP 8.0; runs on a Raspberry Pi 5 with QNX 8.0 | `qnx/Makefile` |
 
 The predictor, policy and framing are pure C with host unit tests (`make -C qnx host-test`). The STM32 safety state machine also has a host test against fake HAL functions (`stm32/test`).
 

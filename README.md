@@ -72,7 +72,7 @@ One 80 s run per policy; the same ordering held in every tuning run on the hardw
 | CPU affinity `ThreadCtl(_NTO_TCTL_RUNMASK)`: critical tasks own core 0; emergency containment moves optional work to core 3 | `sdv_task.c`, `main.c` |
 | `SCHED_FIFO` priorities: critical tasks 60 and 50, guardian 45, optional services 20–12 | `scripts/run_demo.sh` |
 | System CPU load from procnto's idle threads (`devctl(DCMD_PROC_TIDSTATUS)`), used by the `fixed` baseline | `main.c` `cpu_util()` |
-| Built with `qcc -Vgcc_ntoaarch64le` from QNX SDP 8.0 | [`qnx/Makefile`](qnx/Makefile) |
+| Built natively on the Pi with the QNX Everywhere image's gcc (`make -C qnx CC=gcc`); the Makefile is set up for `qcc -Vgcc_ntoaarch64le` cross-builds from QNX SDP 8.0 | [`qnx/Makefile`](qnx/Makefile) |
 
 ## Architecture
 
