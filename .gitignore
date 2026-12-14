@@ -1,0 +1,11 @@
+build/
+*.o
+stm32/test/test_app
+__pycache__/
+*.csv
+compare.png
+!docs/compare.png
+plan.md
+.DS_Store
+!docs/results/*.csv
+dashboard/mac/build/

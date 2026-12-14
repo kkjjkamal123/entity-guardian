@@ -1,0 +1,33 @@
+# Final results, one 80 s run per policy (same build). baseline and smart: run_demo.sh; fixed and signal: run_compare.sh.
+=== baseline, 83.0 s ===
+  brake        jobs   8191  misses     0  worst response   8.39 ms (deadline 10.0 ms)
+  lane_keep    jobs   1749  misses   294  worst response  68.78 ms (deadline 40.0 ms)
+  mean utility kept 100.0%   level changes 0   contained 0.0 s   active experiments 0
+  learned interference k:  infotainment 0.30  telemetry 0.30  cabin_ai 0.30  log_compress 0.30
+  brake        calibrated 95% slack bound: below it 73 of 1600 ticks (4.6%)
+  lane_keep    calibrated 95% slack bound: below it 79 of 1426 ticks (5.5%)
+  end-to-end lane_keep <= 100 ms: jobs 1749  violations 414  worst 196.4 ms   signals rx 3889 lost 263 rejected 3
+=== fixed, 83.0 s ===
+  brake        jobs   8195  misses     0  worst response   8.29 ms (deadline 10.0 ms)
+  lane_keep    jobs   1826  misses   220  worst response  63.05 ms (deadline 40.0 ms)
+  mean utility kept 50.6%   level changes 289   contained 0.0 s   active experiments 0
+  learned interference k:  telemetry 0.30  infotainment 0.30  cabin_ai 0.30  log_compress 0.30
+  brake        calibrated 95% slack bound: below it 115 of 1600 ticks (7.2%)
+  lane_keep    calibrated 95% slack bound: below it 106 of 1473 ticks (7.2%)
+  end-to-end lane_keep <= 100 ms: jobs 1826  violations 225  worst 319.2 ms   signals rx 3955 lost 198 rejected 3
+=== smart, 83.0 s ===
+  brake        jobs   8191  misses     0  worst response   7.33 ms (deadline 10.0 ms)
+  lane_keep    jobs   2042  misses     4  worst response  43.73 ms (deadline 40.0 ms)
+  mean utility kept 62.0%   level changes 87   contained 7.8 s   active experiments 4
+  learned interference k:  infotainment 0.12  telemetry 0.18  cabin_ai 0.21  log_compress 0.04
+  brake        calibrated 95% slack bound: below it 91 of 1600 ticks (5.7%)
+  lane_keep    calibrated 95% slack bound: below it 86 of 1581 ticks (5.4%)
+  end-to-end lane_keep <= 100 ms: jobs 2042  violations 200  worst 125.5 ms   signals rx 4047 lost 105 rejected 2
+=== signal, 83.0 s ===
+  brake        jobs   8195  misses     0  worst response   7.45 ms (deadline 10.0 ms)
+  lane_keep    jobs   2048  misses     0  worst response  36.52 ms (deadline 40.0 ms)
+  mean utility kept 41.3%   level changes 73   contained 4.8 s   active experiments 3
+  learned interference k:  telemetry 0.27  log_compress 0.02  cabin_ai 0.30  infotainment 0.25
+  brake        calibrated 95% slack bound: below it 100 of 1600 ticks (6.3%)
+  lane_keep    calibrated 95% slack bound: below it 132 of 1576 ticks (8.4%)
+  end-to-end lane_keep <= 100 ms: jobs 2048  violations 3  worst 106.5 ms   signals rx 4049 lost 104 rejected 3

@@ -1,0 +1,4 @@
+t,mode,action,service,from,to,reason,risk,risk_deadline,risk_e2e,slack_ewma,signal_age_ms,signal_lost,cpu
+1.00,baseline,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+20.04,baseline,link,stm32,0,0,fault injected: +50 ms latency 5% loss,,,,,,,
+60.11,baseline,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,

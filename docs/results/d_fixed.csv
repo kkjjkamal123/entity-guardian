@@ -1,0 +1,293 @@
+t,mode,action,service,from,to,reason,risk,risk_deadline,risk_e2e,slack_ewma,signal_age_ms,signal_lost,cpu
+1.00,fixed,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+4.05,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,0.00,0.00,0.00,0.663,27.0,0,0.82
+5.10,fixed,restore,telemetry,0,3,risk low for a stable period,0.00,0.00,0.00,0.797,18.0,0,0.06
+5.10,fixed,restore,infotainment,0,3,risk low for a stable period,0.00,0.00,0.00,0.797,18.0,0,0.06
+5.10,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.00,0.00,0.00,0.797,18.0,0,0.06
+5.10,fixed,restore,log_compress,0,3,risk low for a stable period,0.00,0.00,0.00,0.797,18.0,0,0.06
+6.15,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.234,12.8,0,0.77
+6.15,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.234,12.8,0,0.77
+6.15,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.234,12.8,0,0.77
+6.15,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.234,12.8,0,0.77
+7.20,fixed,restore,telemetry,0,3,risk low for a stable period,0.05,0.05,0.00,0.805,18.9,0,0.08
+7.20,fixed,restore,infotainment,0,3,risk low for a stable period,0.05,0.05,0.00,0.805,18.9,0,0.08
+7.20,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.05,0.05,0.00,0.805,18.9,0,0.08
+7.20,fixed,restore,log_compress,0,3,risk low for a stable period,0.05,0.05,0.00,0.805,18.9,0,0.08
+8.25,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.27,0.214,12.8,2,0.77
+8.25,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.27,0.214,12.8,2,0.77
+8.25,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.27,0.214,12.8,2,0.77
+8.25,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.27,0.214,12.8,2,0.77
+9.30,fixed,restore,telemetry,0,3,risk low for a stable period,0.12,0.12,0.00,0.804,20.9,2,0.07
+9.30,fixed,restore,infotainment,0,3,risk low for a stable period,0.12,0.12,0.00,0.804,20.9,2,0.07
+9.30,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.12,0.12,0.00,0.804,20.9,2,0.07
+9.30,fixed,restore,log_compress,0,3,risk low for a stable period,0.12,0.12,0.00,0.804,20.9,2,0.07
+10.35,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.21,0.286,12.9,2,0.89
+10.35,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.21,0.286,12.9,2,0.89
+10.35,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.21,0.286,12.9,2,0.89
+10.35,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.21,0.286,12.9,2,0.89
+11.40,fixed,restore,telemetry,0,3,risk low for a stable period,0.42,0.42,0.00,0.804,21.9,2,0.08
+11.40,fixed,restore,infotainment,0,3,risk low for a stable period,0.42,0.42,0.00,0.804,21.9,2,0.08
+11.40,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.42,0.42,0.00,0.804,21.9,2,0.08
+11.40,fixed,restore,log_compress,0,3,risk low for a stable period,0.42,0.42,0.00,0.804,21.9,2,0.08
+12.45,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.29,0.238,32.8,4,0.80
+12.45,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.29,0.238,32.8,4,0.80
+12.45,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.29,0.238,32.8,4,0.80
+12.45,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.29,0.238,32.8,4,0.80
+13.50,fixed,restore,telemetry,0,3,risk low for a stable period,0.54,0.54,0.00,0.805,3.9,4,0.06
+13.50,fixed,restore,infotainment,0,3,risk low for a stable period,0.54,0.54,0.00,0.805,3.9,4,0.06
+13.50,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.54,0.54,0.00,0.805,3.9,4,0.06
+13.50,fixed,restore,log_compress,0,3,risk low for a stable period,0.54,0.54,0.00,0.805,3.9,4,0.06
+14.55,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.22,0.226,14.8,4,0.81
+14.55,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.22,0.226,14.8,4,0.81
+14.55,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.22,0.226,14.8,4,0.81
+14.55,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.22,0.226,14.8,4,0.81
+15.60,fixed,restore,telemetry,0,3,risk low for a stable period,0.53,0.53,0.00,0.805,4.9,4,0.08
+15.60,fixed,restore,infotainment,0,3,risk low for a stable period,0.53,0.53,0.00,0.805,4.9,4,0.08
+15.60,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.53,0.53,0.00,0.805,4.9,4,0.08
+15.60,fixed,restore,log_compress,0,3,risk low for a stable period,0.53,0.53,0.00,0.805,4.9,4,0.08
+16.65,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.51,0.254,15.9,6,0.78
+16.65,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.51,0.254,15.9,6,0.78
+16.65,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.51,0.254,15.9,6,0.78
+16.65,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.51,0.254,15.9,6,0.78
+17.70,fixed,restore,telemetry,0,3,risk low for a stable period,0.74,0.74,0.00,0.800,6.9,6,0.09
+17.70,fixed,restore,infotainment,0,3,risk low for a stable period,0.74,0.74,0.00,0.800,6.9,6,0.09
+17.70,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.74,0.74,0.00,0.800,6.9,6,0.09
+17.70,fixed,restore,log_compress,0,3,risk low for a stable period,0.74,0.74,0.00,0.800,6.9,6,0.09
+18.75,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.54,0.138,17.8,6,0.96
+18.75,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.54,0.138,17.8,6,0.96
+18.75,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.54,0.138,17.8,6,0.96
+18.75,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.54,0.138,17.8,6,0.96
+19.80,fixed,restore,telemetry,0,3,risk low for a stable period,0.78,0.78,0.00,0.800,12.9,6,0.14
+19.80,fixed,restore,infotainment,0,3,risk low for a stable period,0.78,0.78,0.00,0.800,12.9,6,0.14
+19.80,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.78,0.78,0.00,0.800,12.9,6,0.14
+19.80,fixed,restore,log_compress,0,3,risk low for a stable period,0.78,0.78,0.00,0.800,12.9,6,0.14
+20.01,fixed,link,stm32,0,0,fault injected: +50 ms latency 5% loss,,,,,,,
+20.85,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.031,78.8,7,0.97
+20.85,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.031,78.8,7,0.97
+20.85,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.031,78.8,7,0.97
+20.85,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.031,78.8,7,0.97
+21.90,fixed,restore,telemetry,0,3,risk low for a stable period,0.97,0.97,1.00,0.800,72.9,12,0.14
+21.90,fixed,restore,infotainment,0,3,risk low for a stable period,0.97,0.97,1.00,0.800,72.9,12,0.14
+21.90,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.97,0.97,1.00,0.800,72.9,12,0.14
+21.90,fixed,restore,log_compress,0,3,risk low for a stable period,0.97,0.97,1.00,0.800,72.9,12,0.14
+22.95,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.087,59.8,14,0.88
+22.95,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.087,59.8,14,0.88
+22.95,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.087,59.8,14,0.88
+22.95,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.087,59.8,14,0.88
+24.00,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.782,72.9,18,0.32
+24.00,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.782,72.9,18,0.32
+24.00,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.782,72.9,18,0.32
+24.00,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.782,72.9,18,0.32
+25.10,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.046,72.8,20,0.84
+25.10,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.046,72.8,20,0.84
+25.10,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.046,72.8,20,0.84
+25.10,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.046,72.8,20,0.84
+26.15,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.764,61.9,23,0.20
+26.15,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.764,61.9,23,0.20
+26.15,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.764,61.9,23,0.20
+26.15,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.764,61.9,23,0.20
+27.20,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.170,52.9,27,0.82
+27.20,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.170,52.9,27,0.82
+27.20,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.170,52.9,27,0.82
+27.20,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.170,52.9,27,0.82
+28.25,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.731,63.8,30,0.26
+28.25,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.731,63.8,30,0.26
+28.25,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.731,63.8,30,0.26
+28.25,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.731,63.8,30,0.26
+29.30,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.110,73.8,32,0.85
+29.30,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.110,73.8,32,0.85
+29.30,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.110,73.8,32,0.85
+29.30,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.110,73.8,32,0.85
+30.35,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.653,64.8,35,0.30
+30.35,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.653,64.8,35,0.30
+30.35,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.653,64.8,35,0.30
+30.35,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.653,64.8,35,0.30
+31.40,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.034,55.8,40,0.80
+31.40,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.034,55.8,40,0.80
+31.40,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.034,55.8,40,0.80
+31.40,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.034,55.8,40,0.80
+32.45,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.577,65.8,43,0.40
+32.45,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.577,65.8,43,0.40
+32.45,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.577,65.8,43,0.40
+32.45,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.577,65.8,43,0.40
+33.50,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.011,116.9,50,1.00
+33.50,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.011,116.9,50,1.00
+33.50,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.011,116.9,50,1.00
+33.50,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.011,116.9,50,1.00
+34.55,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.227,66.8,56,0.50
+34.55,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.227,66.8,56,0.50
+34.55,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.227,66.8,56,0.50
+34.55,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.227,66.8,56,0.50
+35.60,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.159,102.8,62,0.98
+35.60,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.159,102.8,62,0.98
+35.60,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.159,102.8,62,0.98
+35.60,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.159,102.8,62,0.98
+36.75,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.222,72.8,65,0.50
+36.75,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.222,72.8,65,0.50
+36.75,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.222,72.8,65,0.50
+36.75,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.222,72.8,65,0.50
+37.80,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.271,242.8,76,1.00
+37.80,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.271,242.8,76,1.00
+37.80,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.271,242.8,76,1.00
+37.80,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.271,242.8,76,1.00
+39.35,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.154,71.8,91,0.49
+39.35,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.154,71.8,91,0.49
+39.35,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.154,71.8,91,0.49
+39.35,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.154,71.8,91,0.49
+40.40,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.119,60.8,96,0.83
+40.40,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.119,60.8,96,0.83
+40.40,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.119,60.8,96,0.83
+40.40,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.119,60.8,96,0.83
+43.65,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.137,52.8,105,0.48
+43.65,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.137,52.8,105,0.48
+43.65,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.137,52.8,105,0.48
+43.65,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.137,52.8,105,0.48
+44.70,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.022,63.9,107,0.90
+44.70,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.022,63.9,107,0.90
+44.70,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.022,63.9,107,0.90
+44.70,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.022,63.9,107,0.90
+45.75,fixed,restore,telemetry,0,3,risk low for a stable period,0.00,0.00,0.99,0.761,53.8,110,0.22
+45.75,fixed,restore,infotainment,0,3,risk low for a stable period,0.00,0.00,0.99,0.761,53.8,110,0.22
+45.75,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.00,0.00,0.99,0.761,53.8,110,0.22
+45.75,fixed,restore,log_compress,0,3,risk low for a stable period,0.00,0.00,0.99,0.761,53.8,110,0.22
+46.80,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.023,64.8,118,0.96
+46.80,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.023,64.8,118,0.96
+46.80,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.023,64.8,118,0.96
+46.80,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.023,64.8,118,0.96
+47.85,fixed,restore,telemetry,0,3,risk low for a stable period,0.00,0.00,1.00,0.759,54.8,121,0.24
+47.85,fixed,restore,infotainment,0,3,risk low for a stable period,0.00,0.00,1.00,0.759,54.8,121,0.24
+47.85,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.00,0.00,1.00,0.759,54.8,121,0.24
+47.85,fixed,restore,log_compress,0,3,risk low for a stable period,0.00,0.00,1.00,0.759,54.8,121,0.24
+48.90,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.019,65.8,127,0.90
+48.90,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.019,65.8,127,0.90
+48.90,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.019,65.8,127,0.90
+48.90,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.019,65.8,127,0.90
+49.95,fixed,restore,telemetry,0,3,risk low for a stable period,0.67,0.67,1.00,0.760,76.8,130,0.21
+49.95,fixed,restore,infotainment,0,3,risk low for a stable period,0.67,0.67,1.00,0.760,76.8,130,0.21
+49.95,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.67,0.67,1.00,0.760,76.8,130,0.21
+49.95,fixed,restore,log_compress,0,3,risk low for a stable period,0.67,0.67,1.00,0.760,76.8,130,0.21
+51.00,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.047,66.8,134,0.91
+51.00,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.047,66.8,134,0.91
+51.00,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.047,66.8,134,0.91
+51.00,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.047,66.8,134,0.91
+52.05,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,56.8,138,0.23
+52.05,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,56.8,138,0.23
+52.05,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,56.8,138,0.23
+52.05,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,56.8,138,0.23
+53.10,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.035,72.8,144,0.86
+53.10,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.035,72.8,144,0.86
+53.10,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.035,72.8,144,0.86
+53.10,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.035,72.8,144,0.86
+54.15,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.761,57.9,147,0.21
+54.15,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.761,57.9,147,0.21
+54.15,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.761,57.9,147,0.21
+54.15,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.761,57.9,147,0.21
+55.20,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.001,128.8,154,0.89
+55.20,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.001,128.8,154,0.89
+55.20,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.001,128.8,154,0.89
+55.20,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.001,128.8,154,0.89
+56.25,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,58.8,161,0.23
+56.25,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,58.8,161,0.23
+56.25,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,58.8,161,0.23
+56.25,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,58.8,161,0.23
+57.30,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.123,72.8,166,0.84
+57.30,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.123,72.8,166,0.84
+57.30,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.123,72.8,166,0.84
+57.30,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.123,72.8,166,0.84
+58.35,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,60.8,169,0.21
+58.35,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,60.8,169,0.21
+58.35,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,60.8,169,0.21
+58.35,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,1.00,0.760,60.8,169,0.21
+59.40,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.135,72.8,175,0.77
+59.40,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.135,72.8,175,0.77
+59.40,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.135,72.8,175,0.77
+59.40,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,0.135,72.8,175,0.77
+60.02,fixed,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+60.45,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.761,22.9,178,0.23
+60.45,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.761,22.9,178,0.23
+60.45,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.761,22.9,178,0.23
+60.45,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.761,22.9,178,0.23
+61.50,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.081,33.8,178,1.00
+61.50,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.081,33.8,178,1.00
+61.50,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.081,33.8,178,1.00
+61.50,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,1.00,-0.081,33.8,178,1.00
+62.55,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.756,3.9,178,0.36
+62.55,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.756,3.9,178,0.36
+62.55,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.756,3.9,178,0.36
+62.55,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.756,3.9,178,0.36
+63.60,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.83,0.089,14.8,181,0.82
+63.60,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.83,0.089,14.8,181,0.82
+63.60,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.83,0.089,14.8,181,0.82
+63.60,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.83,0.089,14.8,181,0.82
+64.65,fixed,restore,telemetry,0,3,risk low for a stable period,0.90,0.90,0.00,0.797,4.9,181,0.21
+64.65,fixed,restore,infotainment,0,3,risk low for a stable period,0.90,0.90,0.00,0.797,4.9,181,0.21
+64.65,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.90,0.90,0.00,0.797,4.9,181,0.21
+64.65,fixed,restore,log_compress,0,3,risk low for a stable period,0.90,0.90,0.00,0.797,4.9,181,0.21
+65.70,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.57,0.278,15.8,181,0.83
+65.70,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.57,0.278,15.8,181,0.83
+65.70,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.57,0.278,15.8,181,0.83
+65.70,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.57,0.278,15.8,181,0.83
+66.75,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.786,6.9,181,0.06
+66.75,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.786,6.9,181,0.06
+66.75,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.786,6.9,181,0.06
+66.75,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.786,6.9,181,0.06
+67.90,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.338,15.9,183,0.83
+67.90,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.338,15.9,183,0.83
+67.90,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.338,15.9,183,0.83
+67.90,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.00,0.338,15.9,183,0.83
+68.95,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,6.9,183,0.06
+68.95,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,6.9,183,0.06
+68.95,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,6.9,183,0.06
+68.95,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,6.9,183,0.06
+70.05,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.06,0.317,32.8,183,0.82
+70.05,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.06,0.317,32.8,183,0.82
+70.05,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.06,0.317,32.8,183,0.82
+70.05,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.06,0.317,32.8,183,0.82
+71.10,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,17.9,183,0.06
+71.10,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,17.9,183,0.06
+71.10,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,17.9,183,0.06
+71.10,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,17.9,183,0.06
+72.15,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.31,0.337,32.8,183,0.90
+72.15,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.31,0.337,32.8,183,0.90
+72.15,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.31,0.337,32.8,183,0.90
+72.15,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.31,0.337,32.8,183,0.90
+73.20,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,18.9,183,0.08
+73.20,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,18.9,183,0.08
+73.20,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,18.9,183,0.08
+73.20,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,18.9,183,0.08
+74.25,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.62,0.188,49.9,185,0.95
+74.25,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.62,0.188,49.9,185,0.95
+74.25,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.62,0.188,49.9,185,0.95
+74.25,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.62,0.188,49.9,185,0.95
+75.30,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.804,19.9,188,0.06
+75.30,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.804,19.9,188,0.06
+75.30,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.804,19.9,188,0.06
+75.30,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.804,19.9,188,0.06
+76.35,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.17,0.336,32.9,188,0.95
+76.35,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.17,0.336,32.9,188,0.95
+76.35,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.17,0.336,32.9,188,0.95
+76.35,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.17,0.336,32.9,188,0.95
+77.40,fixed,restore,telemetry,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,20.9,188,0.08
+77.40,fixed,restore,infotainment,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,20.9,188,0.08
+77.40,fixed,restore,cabin_ai,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,20.9,188,0.08
+77.40,fixed,restore,log_compress,0,3,risk low for a stable period,1.00,1.00,0.00,0.803,20.9,188,0.08
+78.45,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.94,0.097,12.8,194,0.92
+78.45,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.94,0.097,12.8,194,0.92
+78.45,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.94,0.097,12.8,194,0.92
+78.45,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.94,0.097,12.8,194,0.92
+79.50,fixed,restore,telemetry,0,3,risk low for a stable period,0.77,0.77,0.00,0.803,21.9,194,0.06
+79.50,fixed,restore,infotainment,0,3,risk low for a stable period,0.77,0.77,0.00,0.803,21.9,194,0.06
+79.50,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.77,0.77,0.00,0.803,21.9,194,0.06
+79.50,fixed,restore,log_compress,0,3,risk low for a stable period,0.77,0.77,0.00,0.803,21.9,194,0.06
+80.55,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.46,0.287,12.8,196,0.81
+80.55,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.46,0.287,12.8,196,0.81
+80.55,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.46,0.287,12.8,196,0.81
+80.55,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.46,0.287,12.8,196,0.81
+81.60,fixed,restore,telemetry,0,3,risk low for a stable period,0.76,0.76,0.00,0.800,2.9,196,0.08
+81.60,fixed,restore,infotainment,0,3,risk low for a stable period,0.76,0.76,0.00,0.800,2.9,196,0.08
+81.60,fixed,restore,cabin_ai,0,3,risk low for a stable period,0.76,0.76,0.00,0.800,2.9,196,0.08
+81.60,fixed,restore,log_compress,0,3,risk low for a stable period,0.76,0.76,0.00,0.800,2.9,196,0.08
+82.65,fixed,shed,telemetry,3,0,cpu load vs fixed threshold,1.00,1.00,0.73,0.222,33.9,198,0.82
+82.65,fixed,shed,infotainment,3,0,cpu load vs fixed threshold,1.00,1.00,0.73,0.222,33.9,198,0.82
+82.65,fixed,shed,cabin_ai,3,0,cpu load vs fixed threshold,1.00,1.00,0.73,0.222,33.9,198,0.82
+82.65,fixed,shed,log_compress,3,0,cpu load vs fixed threshold,1.00,1.00,0.73,0.222,33.9,198,0.82

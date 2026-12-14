@@ -1,0 +1,167 @@
+t,mode,action,service,from,to,reason,risk,risk_deadline,risk_e2e,slack_ewma,signal_age_ms,signal_lost,cpu
+1.00,smart,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+4.20,smart,shed,telemetry,3,2,deadline risk: slack trend,1.00,1.00,0.16,0.454,48.8,0,0.98
+4.20,smart,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.16,0.454,48.8,0,0.98
+4.25,smart,shed,telemetry,2,1,deadline risk: slack trend,1.00,1.00,1.00,0.375,18.8,2,0.74
+4.30,smart,shed,cabin_ai,3,2,deadline risk: slack trend,1.00,1.00,0.82,0.417,12.8,2,0.47
+4.35,smart,shed,infotainment,3,2,deadline risk: slack trend,1.00,1.00,0.86,0.369,18.8,2,0.40
+4.40,smart,shed,log_compress,3,2,deadline risk: slack trend,1.00,1.00,0.50,0.488,12.8,2,0.35
+4.45,smart,shed,cabin_ai,2,1,deadline risk: slack trend,1.00,1.00,0.21,0.498,18.9,2,0.37
+4.50,smart,shed,telemetry,1,0,deadline risk: slack trend,1.00,1.00,0.20,0.501,12.8,2,0.40
+4.55,smart,shed,infotainment,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.503,18.9,2,0.34
+4.60,smart,shed,cabin_ai,1,0,deadline risk: slack trend,1.00,1.00,0.00,0.510,12.9,2,0.27
+4.65,smart,shed,log_compress,2,1,deadline risk: slack trend,0.96,0.96,0.00,0.511,19.7,2,0.37
+4.70,smart,shed,log_compress,1,0,deadline risk: slack trend,0.62,0.62,0.00,0.554,12.9,2,0.19
+4.95,smart,release,optional->core3,1,0,risk low for a stable period,0.00,0.00,0.00,0.580,20.0,2,0.14
+5.00,smart,learn,log_compress,0,0,interference k 0.300 -> 0.237,0.00,0.00,0.00,0.563,12.9,2,0.14
+5.90,smart,restore,log_compress,0,1,risk low for a stable period,0.00,0.00,0.00,0.583,12.9,2,0.13
+6.20,smart,learn,log_compress,1,1,interference k 0.237 -> 0.226,0.00,0.00,0.00,0.563,12.9,2,0.14
+6.90,smart,restore,log_compress,1,2,risk low for a stable period,0.00,0.00,0.00,0.550,12.9,2,0.19
+7.20,smart,learn,log_compress,2,2,interference k 0.226 -> 0.158,0.00,0.00,0.00,0.588,12.9,2,0.13
+7.90,smart,restore,log_compress,2,3,risk low for a stable period,0.00,0.00,0.00,0.579,12.9,2,0.21
+8.20,smart,learn,log_compress,3,3,interference k 0.158 -> 0.149,0.00,0.00,0.00,0.562,12.9,2,0.14
+8.70,smart,experiment,infotainment,1,0,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.581,12.9,2,0.31
+9.00,smart,experiment-undo,infotainment,0,1,active probe: undo and measure again,0.00,0.00,0.00,0.775,12.9,2,0.05
+9.00,smart,learn,infotainment,1,1,interference k 0.300 -> 0.440,0.00,0.00,0.00,0.775,12.9,2,0.05
+9.30,smart,learn,infotainment,1,1,interference k 0.440 -> 0.538,0.00,0.00,0.00,0.581,12.9,2,0.33
+10.00,smart,restore,cabin_ai,0,1,risk low for a stable period,0.00,0.00,0.00,0.590,12.9,2,0.13
+10.30,smart,learn,cabin_ai,1,1,interference k 0.300 -> 0.283,0.00,0.00,0.00,0.525,12.8,2,0.41
+11.00,smart,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.00,0.518,12.9,2,0.20
+11.30,smart,learn,telemetry,1,1,interference k 0.300 -> 0.251,0.00,0.00,0.00,0.487,12.9,2,0.37
+12.00,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.506,12.9,2,0.33
+12.30,smart,learn,cabin_ai,2,2,interference k 0.283 -> 0.241,0.01,0.01,0.00,0.470,12.9,2,0.46
+13.00,smart,experiment,telemetry,1,0,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.470,13.9,2,0.46
+13.30,smart,learn,telemetry,0,0,interference k 0.251 -> 0.176,0.16,0.16,0.00,0.415,13.8,2,0.60
+14.35,smart,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.00,0.466,3.9,2,0.35
+14.65,smart,learn,telemetry,1,1,interference k 0.176 -> 0.157,0.00,0.00,0.00,0.444,3.9,2,0.54
+15.35,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.455,4.8,2,0.34
+15.65,smart,learn,infotainment,2,2,interference k 0.538 -> 0.415,0.00,0.00,0.00,0.423,4.8,2,0.56
+16.35,smart,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.404,5.6,2,0.50
+16.65,smart,learn,cabin_ai,3,3,interference k 0.241 -> 0.204,0.00,0.00,0.00,0.374,5.8,2,0.63
+16.95,smart,shed,infotainment,2,1,deadline risk: slack trend,0.59,0.59,0.00,0.357,5.8,2,0.54
+17.25,smart,learn,infotainment,1,1,interference k 0.415 -> 0.376,0.00,0.00,0.00,0.428,5.8,2,0.74
+18.30,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.429,16.8,2,0.62
+18.45,smart,shed,cabin_ai,3,2,deadline risk: slack trend,0.51,0.51,0.00,0.355,6.8,2,0.84
+18.75,smart,learn,cabin_ai,2,2,interference k 0.204 -> 0.194,0.00,0.00,0.00,0.398,6.8,2,0.46
+19.60,smart,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.421,16.8,2,0.58
+19.90,smart,learn,cabin_ai,3,3,interference k 0.194 -> 0.179,0.00,0.00,0.00,0.385,17.8,2,0.72
+20.03,smart,link,stm32,0,0,fault injected: +50 ms latency 5% loss,,,,,,,
+20.05,smart,shed,infotainment,2,1,deadline risk: slack trend,0.52,0.52,0.00,0.363,32.8,2,0.76
+20.35,smart,learn,infotainment,1,1,interference k 0.376 -> 0.298,0.12,0.12,1.00,0.391,72.8,2,0.45
+23.20,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.92,0.429,59.8,10,0.64
+23.50,smart,learn,infotainment,2,2,interference k 0.298 -> 0.260,0.00,0.00,0.57,0.385,59.8,11,0.75
+23.65,smart,shed,cabin_ai,3,2,deadline risk: slack trend,0.54,0.54,0.89,0.316,72.8,11,0.67
+23.95,smart,learn,cabin_ai,2,2,interference k 0.179 -> 0.229,0.00,0.00,0.99,0.402,72.8,12,0.57
+24.75,smart,restore,cabin_ai,2,3,risk low for a stable period,0.10,0.10,1.00,0.407,72.7,14,0.56
+24.90,smart,shed,cabin_ai,3,2,deadline risk: slack trend,0.76,0.76,1.00,0.312,61.8,15,0.77
+25.20,smart,learn,cabin_ai,2,2,interference k 0.229 -> 0.259,0.39,0.39,1.00,0.395,61.8,16,0.58
+27.00,smart,restore,infotainment,2,3,risk low for a stable period,0.07,0.07,1.00,0.408,62.9,21,0.58
+27.30,smart,shed,infotainment,3,2,deadline risk: slack trend,0.61,0.61,1.00,0.328,82.9,21,0.78
+27.30,smart,learn,infotainment,2,2,interference k 0.260 -> 0.277,0.61,0.61,1.00,0.328,82.9,21,0.78
+27.60,smart,learn,infotainment,2,2,interference k 0.277 -> 0.269,0.00,0.00,0.79,0.391,62.9,22,0.55
+28.45,smart,shed,cabin_ai,2,1,deadline risk: slack trend,1.00,1.00,1.00,0.236,53.8,26,0.68
+28.45,smart,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,1.00,0.236,53.8,26,0.68
+28.50,smart,shed,infotainment,2,1,deadline risk: slack trend,0.81,0.81,1.00,0.306,63.8,26,0.71
+28.65,smart,release,optional->core3,1,0,risk low for a stable period,0.00,0.00,1.00,0.434,53.8,26,0.51
+28.80,smart,learn,infotainment,1,1,interference k 0.269 -> 0.361,0.00,0.00,1.00,0.450,63.8,27,0.53
+29.60,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.86,0.429,64.9,29,0.54
+29.90,smart,learn,cabin_ai,2,2,interference k 0.259 -> 0.209,0.00,0.00,1.00,0.406,64.9,30,0.70
+30.65,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.57,0.57,0.89,0.334,54.8,31,0.72
+30.95,smart,learn,cabin_ai,1,1,interference k 0.209 -> 0.260,0.00,0.00,1.00,0.428,55.8,33,0.52
+31.70,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.55,0.407,65.8,34,0.67
+32.00,smart,learn,cabin_ai,2,2,interference k 0.260 -> 0.223,0.34,0.34,1.00,0.373,66.8,35,0.60
+32.35,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.58,0.58,1.00,0.348,56.8,35,0.66
+32.65,smart,learn,cabin_ai,1,1,interference k 0.223 -> 0.226,0.00,0.00,0.71,0.406,56.8,36,0.63
+33.60,smart,shed,cabin_ai,1,0,deadline risk: slack trend,0.53,0.53,0.83,0.340,66.8,39,0.63
+33.90,smart,learn,cabin_ai,0,0,interference k 0.226 -> 0.313,0.00,0.00,0.96,0.470,67.9,40,0.65
+34.35,smart,shed,infotainment,1,0,deadline risk: slack trend,0.52,0.52,1.00,0.321,57.8,40,0.54
+34.55,smart,shed,log_compress,3,2,deadline risk: slack trend,0.93,0.93,1.00,0.275,57.8,41,0.53
+34.55,smart,contain,optional->core3,0,1,deadline risk: slack trend,0.93,0.93,1.00,0.275,57.8,41,0.53
+34.60,smart,shed,log_compress,2,1,deadline risk: slack trend,1.00,1.00,1.00,0.271,72.8,41,0.59
+34.65,smart,shed,telemetry,1,0,deadline risk: slack trend,1.00,1.00,1.00,0.268,57.8,41,0.64
+34.70,smart,shed,log_compress,1,0,deadline risk: slack trend,0.92,0.92,1.00,0.297,72.8,41,0.85
+35.00,smart,learn,log_compress,0,0,interference k 0.149 -> 0.125,0.62,0.62,1.00,0.304,67.8,43,0.50
+40.85,smart,release,optional->core3,1,0,risk low for a stable period,0.15,0.15,0.94,0.308,60.8,57,0.52
+45.20,smart,restore,log_compress,0,1,risk low for a stable period,0.00,0.00,0.00,0.649,53.9,68,0.23
+45.50,smart,learn,log_compress,1,1,interference k 0.125 -> 0.102,0.00,0.00,0.03,0.644,53.9,69,0.23
+46.20,smart,restore,log_compress,1,2,risk low for a stable period,0.00,0.00,0.00,0.647,53.9,70,0.23
+46.50,smart,learn,log_compress,2,2,interference k 0.102 -> 0.072,0.00,0.00,0.21,0.648,53.9,71,0.31
+47.20,smart,restore,log_compress,2,3,risk low for a stable period,0.00,0.00,0.00,0.649,54.9,73,0.24
+47.50,smart,learn,log_compress,3,3,interference k 0.072 -> 0.075,0.00,0.00,0.15,0.641,54.9,74,0.41
+47.95,smart,experiment,log_compress,3,2,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.648,64.8,75,0.24
+48.25,smart,experiment-undo,log_compress,2,3,active probe: undo and measure again,0.00,0.00,0.00,0.648,65.8,75,0.40
+48.25,smart,learn,log_compress,3,3,interference k 0.075 -> 0.052,0.00,0.00,0.00,0.648,65.8,75,0.40
+48.55,smart,learn,log_compress,3,3,interference k 0.052 -> 0.037,0.00,0.00,0.23,0.649,65.8,76,0.25
+49.25,smart,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.03,0.639,65.8,78,0.51
+49.55,smart,learn,telemetry,1,1,interference k 0.157 -> 0.110,0.00,0.00,0.17,0.649,66.8,79,0.26
+50.25,smart,restore,infotainment,0,1,risk low for a stable period,0.00,0.00,0.01,0.647,66.8,80,0.40
+50.55,smart,learn,infotainment,1,1,interference k 0.361 -> 0.327,0.00,0.00,0.44,0.583,66.8,81,0.32
+51.25,smart,restore,cabin_ai,0,1,risk low for a stable period,0.00,0.00,0.36,0.553,72.8,83,0.46
+51.55,smart,learn,cabin_ai,1,1,interference k 0.313 -> 0.308,0.00,0.00,0.74,0.478,72.8,84,0.37
+52.25,smart,experiment,infotainment,1,0,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.29,0.449,72.8,85,0.53
+52.55,smart,experiment-undo,infotainment,0,1,active probe: undo and measure again,0.00,0.00,0.44,0.531,72.8,86,0.32
+52.55,smart,learn,infotainment,1,1,interference k 0.327 -> 0.326,0.00,0.00,0.44,0.531,72.8,86,0.32
+52.85,smart,learn,infotainment,1,1,interference k 0.326 -> 0.304,0.00,0.00,0.43,0.466,72.8,87,0.71
+53.55,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.59,0.490,72.8,89,0.61
+53.85,smart,learn,infotainment,2,2,interference k 0.304 -> 0.254,0.00,0.00,0.67,0.456,72.8,90,0.64
+55.40,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.81,0.458,59.9,94,0.55
+55.70,smart,learn,cabin_ai,2,2,interference k 0.308 -> 0.266,0.00,0.00,0.32,0.415,59.8,94,0.74
+58.15,smart,restore,telemetry,1,2,risk low for a stable period,0.00,0.00,0.66,0.390,72.8,100,0.51
+58.45,smart,learn,telemetry,2,2,interference k 0.110 -> 0.077,0.00,0.00,0.70,0.399,71.8,101,0.64
+59.15,smart,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.41,0.396,72.8,103,0.50
+59.45,smart,learn,infotainment,3,3,interference k 0.254 -> 0.187,0.13,0.13,0.79,0.389,72.8,104,0.79
+59.55,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.65,0.65,0.93,0.306,72.7,104,0.64
+59.85,smart,learn,cabin_ai,1,1,interference k 0.266 -> 0.290,0.25,0.25,0.68,0.392,72.8,105,0.66
+60.08,smart,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+61.75,smart,shed,infotainment,3,2,deadline risk: slack trend,0.59,0.59,0.00,0.272,12.8,105,0.65
+62.05,smart,learn,infotainment,2,2,interference k 0.187 -> 0.321,0.00,0.00,0.00,0.430,12.9,105,0.55
+62.80,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.434,19.8,105,0.64
+63.10,smart,learn,cabin_ai,2,2,interference k 0.290 -> 0.244,0.05,0.05,0.00,0.400,19.8,105,0.71
+64.00,smart,shed,infotainment,2,1,deadline risk: slack trend,0.56,0.56,0.00,0.344,19.8,105,0.80
+64.30,smart,learn,infotainment,1,1,interference k 0.321 -> 0.307,0.00,0.00,0.00,0.412,20.8,105,0.45
+65.10,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.445,20.9,105,0.63
+65.40,smart,learn,infotainment,2,2,interference k 0.307 -> 0.266,0.00,0.00,0.00,0.403,20.9,105,0.62
+66.10,smart,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.00,0.407,21.8,105,0.63
+66.40,smart,learn,infotainment,3,3,interference k 0.266 -> 0.221,0.00,0.00,0.00,0.378,21.8,105,0.69
+67.10,smart,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.365,21.8,105,0.68
+67.40,smart,learn,cabin_ai,3,3,interference k 0.244 -> 0.171,0.00,0.00,0.00,0.368,21.8,105,0.71
+67.55,smart,shed,infotainment,3,2,deadline risk: slack trend,0.52,0.52,0.00,0.362,12.9,105,0.66
+67.65,smart,shed,cabin_ai,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.287,32.8,105,0.91
+67.65,smart,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.00,0.287,32.8,105,0.91
+67.70,smart,shed,telemetry,2,1,deadline risk: slack trend,0.94,0.94,0.00,0.326,22.7,105,0.49
+67.80,smart,release,optional->core3,1,0,risk low for a stable period,0.00,0.00,0.00,0.434,22.9,105,0.33
+68.00,smart,learn,telemetry,1,1,interference k 0.077 -> 0.179,0.00,0.00,0.00,0.413,22.9,105,0.47
+68.75,smart,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.385,12.8,105,0.42
+69.05,smart,learn,cabin_ai,3,3,interference k 0.171 -> 0.125,0.44,0.44,0.00,0.380,13.8,105,0.68
+69.10,smart,shed,cabin_ai,3,2,deadline risk: slack trend,0.92,0.92,0.00,0.376,23.9,105,0.95
+69.10,smart,contain,optional->core3,0,1,deadline risk: slack trend,0.92,0.92,0.00,0.376,23.9,105,0.95
+69.15,smart,shed,infotainment,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.321,13.3,105,0.48
+69.20,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.91,0.91,0.00,0.401,3.9,105,0.34
+69.30,smart,release,optional->core3,1,0,risk low for a stable period,0.08,0.08,0.00,0.463,3.9,105,0.31
+69.50,smart,learn,cabin_ai,1,1,interference k 0.125 -> 0.200,0.00,0.00,0.00,0.495,3.8,105,0.42
+70.25,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.505,13.9,105,0.38
+70.55,smart,learn,infotainment,2,2,interference k 0.221 -> 0.252,0.00,0.00,0.00,0.423,13.9,105,0.34
+71.25,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.458,14.8,105,0.49
+71.55,smart,learn,cabin_ai,2,2,interference k 0.200 -> 0.204,0.00,0.00,0.00,0.404,14.7,105,0.40
+73.05,smart,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.400,15.9,105,0.52
+73.35,smart,shed,cabin_ai,3,2,deadline risk: slack trend,0.65,0.65,0.00,0.393,15.8,105,0.70
+73.35,smart,learn,cabin_ai,2,2,interference k 0.204 -> 0.151,0.65,0.65,0.00,0.393,15.8,105,0.70
+73.40,smart,shed,infotainment,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.364,6.6,105,0.76
+73.40,smart,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.00,0.364,6.6,105,0.76
+73.45,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.75,0.75,0.00,0.404,16.8,105,0.41
+73.55,smart,release,optional->core3,1,0,risk low for a stable period,0.04,0.04,0.00,0.463,15.9,105,0.20
+73.75,smart,learn,cabin_ai,1,1,interference k 0.151 -> 0.204,0.00,0.00,0.00,0.486,16.9,105,0.25
+74.50,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.509,6.9,105,0.39
+74.80,smart,learn,cabin_ai,2,2,interference k 0.204 -> 0.202,0.00,0.00,0.00,0.460,6.9,105,0.43
+75.50,smart,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.461,12.9,105,0.50
+75.80,smart,learn,infotainment,2,2,interference k 0.252 -> 0.217,0.00,0.00,0.00,0.427,12.9,105,0.57
+76.50,smart,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.00,0.393,12.8,105,0.62
+76.80,smart,learn,infotainment,3,3,interference k 0.217 -> 0.207,0.05,0.05,0.00,0.347,12.8,105,0.81
+77.30,smart,shed,infotainment,3,2,deadline risk: slack trend,0.61,0.61,0.00,0.377,12.8,105,0.67
+77.60,smart,learn,infotainment,2,2,interference k 0.207 -> 0.168,0.00,0.00,0.00,0.396,12.9,105,0.45
+78.35,smart,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.00,0.393,18.8,105,0.40
+78.65,smart,learn,infotainment,3,3,interference k 0.168 -> 0.117,0.18,0.18,0.00,0.394,19.8,105,0.61
+78.75,smart,shed,cabin_ai,2,1,deadline risk: slack trend,0.51,0.51,0.00,0.380,19.8,105,0.50
+79.05,smart,learn,cabin_ai,1,1,interference k 0.202 -> 0.193,0.00,0.00,0.00,0.423,19.9,105,0.52
+79.80,smart,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.441,12.8,105,0.46
+80.10,smart,learn,cabin_ai,2,2,interference k 0.193 -> 0.210,0.24,0.24,0.00,0.379,12.8,105,0.70

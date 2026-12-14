@@ -1,0 +1,137 @@
+t,mode,action,service,from,to,reason,risk,risk_deadline,risk_e2e,slack_ewma,signal_age_ms,signal_lost,cpu
+1.00,signal,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+4.15,signal,shed,telemetry,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.497,6.9,1,0.87
+4.15,signal,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.00,0.497,6.9,1,0.87
+4.20,signal,shed,telemetry,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.449,16.9,1,0.66
+4.25,signal,shed,cabin_ai,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.418,6.8,1,0.49
+4.30,signal,shed,log_compress,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.404,16.8,1,0.45
+4.35,signal,shed,infotainment,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.492,6.9,1,0.41
+4.40,signal,shed,cabin_ai,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.524,16.9,1,0.41
+4.45,signal,shed,telemetry,1,0,deadline risk: slack trend,1.00,1.00,0.00,0.520,6.9,1,0.40
+4.50,signal,shed,infotainment,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.533,16.9,1,0.35
+4.55,signal,shed,cabin_ai,1,0,deadline risk: slack trend,1.00,1.00,0.00,0.536,6.8,1,0.35
+4.60,signal,shed,log_compress,2,1,deadline risk: slack trend,0.86,0.86,0.00,0.535,17.7,1,0.24
+4.85,signal,release,optional->core3,1,0,risk low for a stable period,0.09,0.09,0.00,0.595,6.9,1,0.13
+4.90,signal,learn,log_compress,1,1,interference k 0.300 -> 0.354,0.00,0.00,0.00,0.585,16.9,1,0.18
+5.80,signal,restore,cabin_ai,0,1,risk low for a stable period,0.00,0.00,0.00,0.624,17.9,1,0.23
+6.10,signal,learn,cabin_ai,1,1,interference k 0.300 -> 0.316,0.27,0.27,0.00,0.532,17.9,1,0.25
+7.45,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.510,12.8,1,0.24
+7.75,signal,learn,infotainment,2,2,interference k 0.300 -> 0.227,0.00,0.00,0.00,0.496,12.8,1,0.32
+8.45,signal,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.00,0.474,12.9,1,0.29
+8.75,signal,learn,telemetry,1,1,interference k 0.300 -> 0.212,0.00,0.00,0.00,0.472,12.9,1,0.38
+9.45,signal,restore,log_compress,1,2,risk low for a stable period,0.00,0.00,0.00,0.467,12.9,1,0.37
+9.75,signal,learn,log_compress,2,2,interference k 0.354 -> 0.269,0.05,0.05,0.00,0.460,12.9,1,0.47
+10.20,signal,experiment,telemetry,1,0,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.466,19.9,1,0.41
+10.50,signal,experiment-undo,telemetry,0,1,active probe: undo and measure again,0.00,0.00,0.00,0.489,19.9,1,0.34
+10.50,signal,learn,telemetry,1,1,interference k 0.212 -> 0.183,0.00,0.00,0.00,0.489,19.9,1,0.34
+10.80,signal,learn,telemetry,1,1,interference k 0.183 -> 0.171,0.00,0.00,0.00,0.460,19.9,1,0.44
+11.50,signal,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.00,0.496,20.9,1,0.49
+11.80,signal,learn,infotainment,3,3,interference k 0.227 -> 0.199,0.02,0.02,0.00,0.463,20.9,1,0.55
+12.90,signal,restore,cabin_ai,1,2,risk low for a stable period,0.03,0.03,0.00,0.453,20.9,1,0.51
+13.20,signal,learn,cabin_ai,2,2,interference k 0.316 -> 0.267,0.17,0.17,0.00,0.415,21.8,1,0.58
+14.95,signal,restore,telemetry,1,2,risk low for a stable period,0.00,0.00,0.00,0.393,12.8,1,0.59
+15.25,signal,learn,telemetry,2,2,interference k 0.171 -> 0.120,0.00,0.00,0.00,0.423,12.9,1,0.47
+15.95,signal,restore,log_compress,2,3,risk low for a stable period,0.00,0.00,0.00,0.411,32.9,1,0.83
+16.25,signal,learn,log_compress,3,3,interference k 0.269 -> 0.188,0.00,0.00,0.00,0.427,13.9,2,0.52
+16.95,signal,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.400,13.8,2,0.77
+17.25,signal,learn,cabin_ai,3,3,interference k 0.267 -> 0.266,0.46,0.46,0.00,0.330,14.7,4,0.68
+17.30,signal,shed,cabin_ai,3,2,deadline risk: slack trend,0.80,0.80,0.00,0.266,4.7,4,0.83
+17.35,signal,shed,log_compress,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.212,14.7,4,0.87
+17.35,signal,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.00,0.212,14.7,4,0.87
+17.40,signal,shed,telemetry,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.253,4.8,4,0.66
+17.45,signal,shed,infotainment,3,2,deadline risk: slack trend,0.82,0.82,0.00,0.327,14.8,4,0.47
+17.55,signal,release,optional->core3,1,0,risk low for a stable period,0.11,0.11,0.00,0.481,14.8,4,0.44
+17.75,signal,learn,infotainment,2,2,interference k 0.199 -> 0.297,0.00,0.00,0.00,0.459,14.8,4,0.54
+18.50,signal,restore,telemetry,1,2,risk low for a stable period,0.00,0.00,0.00,0.382,4.8,4,0.79
+18.80,signal,learn,telemetry,2,2,interference k 0.120 -> 0.084,0.00,0.00,0.00,0.439,5.8,4,0.69
+19.50,signal,restore,infotainment,2,3,risk low for a stable period,0.00,0.00,0.00,0.446,5.8,4,0.62
+19.80,signal,learn,infotainment,3,3,interference k 0.297 -> 0.255,0.00,0.00,0.00,0.407,5.8,4,0.73
+20.01,signal,link,stm32,0,0,fault injected: +50 ms latency 5% loss,,,,,,,
+20.30,signal,shed,infotainment,3,2,end-to-end risk: late/stale signal,0.87,0.22,0.87,0.413,66.8,4,0.68
+20.35,signal,shed,cabin_ai,2,1,end-to-end risk: late/stale signal,0.98,0.00,0.98,0.410,55.9,5,0.69
+20.35,signal,contain,optional->core3,0,1,end-to-end risk: late/stale signal,0.98,0.00,0.98,0.410,55.9,5,0.69
+20.40,signal,shed,infotainment,2,1,end-to-end risk: late/stale signal,0.93,0.00,0.93,0.443,66.7,5,0.49
+20.45,signal,shed,telemetry,2,1,end-to-end risk: late/stale signal,1.00,0.00,1.00,0.468,56.8,5,0.45
+20.50,signal,shed,cabin_ai,1,0,end-to-end risk: late/stale signal,1.00,0.00,1.00,0.491,66.7,5,0.37
+20.55,signal,shed,log_compress,2,1,end-to-end risk: late/stale signal,1.00,0.00,1.00,0.491,56.8,5,0.56
+20.60,signal,shed,log_compress,1,0,end-to-end risk: late/stale signal,0.99,0.00,0.99,0.506,66.8,5,0.32
+20.65,signal,shed,infotainment,1,0,end-to-end risk: late/stale signal,0.92,0.00,0.92,0.519,56.8,5,0.25
+20.70,signal,shed,telemetry,1,0,end-to-end risk: late/stale signal,0.82,0.00,0.82,0.615,66.8,5,0.27
+21.00,signal,learn,telemetry,0,0,interference k 0.084 -> 0.363,0.31,0.00,0.31,0.819,66.9,6,0.14
+21.05,signal,release,optional->core3,1,0,risk low for a stable period,0.08,0.00,0.08,0.827,56.9,6,0.16
+39.90,signal,contain,optional->core3,0,1,end-to-end risk: late/stale signal,0.91,0.00,0.91,0.393,57.9,54,0.44
+42.90,signal,release,optional->core3,1,0,risk low for a stable period,0.00,0.00,0.00,0.380,59.9,61,0.44
+44.65,signal,restore,infotainment,0,1,risk low for a stable period,0.00,0.00,0.00,0.762,72.8,65,0.24
+44.95,signal,learn,infotainment,1,1,interference k 0.255 -> 0.322,0.00,0.00,0.00,0.640,70.8,66,0.30
+46.45,signal,restore,log_compress,0,1,risk low for a stable period,0.00,0.00,0.00,0.610,72.8,70,0.29
+46.75,signal,learn,log_compress,1,1,interference k 0.188 -> 0.190,0.00,0.00,0.00,0.591,72.8,70,0.34
+48.45,signal,restore,log_compress,1,2,risk low for a stable period,0.06,0.00,0.06,0.600,53.8,75,0.29
+48.75,signal,learn,log_compress,2,2,interference k 0.190 -> 0.171,0.00,0.00,0.00,0.587,53.8,75,0.44
+50.65,signal,restore,cabin_ai,0,1,risk low for a stable period,0.00,0.00,0.00,0.578,54.8,80,0.31
+50.95,signal,learn,cabin_ai,1,1,interference k 0.266 -> 0.238,0.00,0.00,0.00,0.532,54.8,81,0.49
+53.45,signal,shed,cabin_ai,1,0,end-to-end risk: late/stale signal,0.69,0.00,0.69,0.470,56.8,88,0.42
+53.75,signal,learn,cabin_ai,0,0,interference k 0.238 -> 0.329,0.05,0.00,0.05,0.607,56.8,88,0.46
+55.25,signal,shed,log_compress,2,1,end-to-end risk: late/stale signal,0.51,0.00,0.51,0.608,57.8,92,0.29
+55.55,signal,learn,log_compress,1,1,interference k 0.171 -> 0.120,0.38,0.00,0.38,0.581,57.8,93,0.34
+57.40,signal,shed,infotainment,1,0,end-to-end risk: late/stale signal,0.68,0.00,0.68,0.590,92.9,97,0.27
+57.70,signal,learn,infotainment,0,0,interference k 0.322 -> 0.399,0.23,0.00,0.23,0.738,72.9,98,0.44
+59.40,signal,shed,log_compress,1,0,end-to-end risk: late/stale signal,0.66,0.00,0.66,0.769,92.9,102,0.22
+59.70,signal,learn,log_compress,0,0,interference k 0.120 -> 0.084,0.26,0.00,0.26,0.768,72.9,103,0.20
+60.02,signal,link,stm32,0,0,fault injected: +0 ms latency 0% loss,,,,,,,
+60.85,signal,restore,log_compress,0,1,risk low for a stable period,0.00,0.00,0.00,0.764,20.9,104,0.24
+61.15,signal,learn,log_compress,1,1,interference k 0.084 -> 0.059,0.00,0.00,0.00,0.767,20.9,104,0.31
+61.85,signal,restore,log_compress,1,2,risk low for a stable period,0.00,0.00,0.00,0.758,21.9,104,0.24
+62.15,signal,learn,log_compress,2,2,interference k 0.059 -> 0.041,0.00,0.00,0.00,0.766,21.9,104,0.40
+62.85,signal,restore,log_compress,2,3,risk low for a stable period,0.00,0.00,0.00,0.765,21.9,104,0.24
+63.15,signal,learn,log_compress,3,3,interference k 0.041 -> 0.035,0.00,0.00,0.00,0.759,21.9,104,0.49
+63.60,signal,experiment,log_compress,3,2,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.762,12.8,104,0.22
+63.90,signal,experiment-undo,log_compress,2,3,active probe: undo and measure again,0.00,0.00,0.00,0.766,12.8,104,0.24
+63.90,signal,learn,log_compress,3,3,interference k 0.035 -> 0.031,0.00,0.00,0.00,0.766,12.8,104,0.24
+64.20,signal,learn,log_compress,3,3,interference k 0.031 -> 0.022,0.00,0.00,0.00,0.818,12.9,104,0.08
+64.90,signal,restore,infotainment,0,1,risk low for a stable period,0.00,0.00,0.00,0.841,13.9,104,0.10
+65.20,signal,learn,infotainment,1,1,interference k 0.399 -> 0.533,0.00,0.00,0.00,0.627,13.9,104,0.17
+65.90,signal,restore,cabin_ai,0,1,risk low for a stable period,0.00,0.00,0.00,0.627,13.9,104,0.18
+66.20,signal,learn,cabin_ai,1,1,interference k 0.329 -> 0.343,0.00,0.00,0.00,0.533,13.9,104,0.23
+66.90,signal,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.00,0.541,14.9,104,0.26
+67.20,signal,learn,telemetry,1,1,interference k 0.363 -> 0.311,0.00,0.00,0.00,0.503,14.9,104,0.38
+67.90,signal,experiment,cabin_ai,1,0,active probe: measure this service's causal effect on critical slack,0.00,0.00,0.00,0.563,15.9,104,0.37
+68.20,signal,experiment-undo,cabin_ai,0,1,active probe: undo and measure again,0.00,0.00,0.00,0.597,15.9,104,0.33
+68.20,signal,learn,cabin_ai,1,1,interference k 0.343 -> 0.280,0.00,0.00,0.00,0.597,15.9,104,0.33
+68.50,signal,learn,cabin_ai,1,1,interference k 0.280 -> 0.224,0.00,0.00,0.00,0.573,15.8,104,0.37
+69.20,signal,restore,cabin_ai,1,2,risk low for a stable period,0.00,0.00,0.00,0.541,15.9,104,0.33
+69.50,signal,learn,cabin_ai,2,2,interference k 0.224 -> 0.202,0.00,0.00,0.00,0.503,16.8,104,0.42
+70.20,signal,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.458,16.9,104,0.42
+70.50,signal,learn,cabin_ai,3,3,interference k 0.202 -> 0.146,0.00,0.00,0.00,0.454,16.9,104,0.52
+71.20,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.462,17.9,104,0.57
+71.50,signal,learn,infotainment,2,2,interference k 0.533 -> 0.436,0.00,0.00,0.00,0.409,17.8,104,0.79
+71.70,signal,shed,infotainment,2,1,deadline risk: slack trend,0.60,0.60,0.00,0.349,17.8,104,0.72
+72.00,signal,learn,infotainment,1,1,interference k 0.436 -> 0.416,0.00,0.00,0.00,0.442,17.8,104,0.57
+72.80,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.471,18.8,104,0.54
+73.10,signal,learn,infotainment,2,2,interference k 0.416 -> 0.385,0.00,0.00,0.00,0.391,18.8,104,0.62
+73.85,signal,shed,infotainment,2,1,deadline risk: slack trend,0.59,0.59,0.00,0.337,12.8,104,0.57
+74.15,signal,learn,infotainment,1,1,interference k 0.385 -> 0.402,0.00,0.00,0.00,0.447,12.8,104,0.75
+74.90,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.448,19.8,104,0.56
+75.20,signal,learn,infotainment,2,2,interference k 0.402 -> 0.323,0.00,0.00,0.00,0.412,20.8,104,0.64
+75.40,signal,shed,infotainment,2,1,deadline risk: slack trend,0.62,0.62,0.00,0.357,20.8,104,0.92
+75.70,signal,learn,infotainment,1,1,interference k 0.323 -> 0.338,0.01,0.01,0.00,0.451,20.8,104,0.60
+76.60,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.437,20.9,104,0.70
+76.90,signal,learn,infotainment,2,2,interference k 0.338 -> 0.280,0.00,0.00,0.00,0.401,21.8,104,0.65
+77.00,signal,shed,infotainment,2,1,deadline risk: slack trend,0.50,0.50,0.00,0.390,21.8,104,0.63
+77.30,signal,learn,infotainment,1,1,interference k 0.280 -> 0.234,0.00,0.00,0.00,0.421,21.9,104,0.53
+78.10,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.476,21.8,104,0.55
+78.40,signal,learn,infotainment,2,2,interference k 0.234 -> 0.262,0.00,0.00,0.00,0.390,22.8,104,0.81
+78.55,signal,shed,cabin_ai,3,2,deadline risk: slack trend,0.64,0.64,0.00,0.385,12.8,104,0.75
+78.85,signal,learn,cabin_ai,2,2,interference k 0.146 -> 0.150,0.00,0.00,0.00,0.424,12.9,104,0.41
+79.70,signal,restore,cabin_ai,2,3,risk low for a stable period,0.00,0.00,0.00,0.416,2.9,104,0.50
+80.00,signal,learn,cabin_ai,3,3,interference k 0.150 -> 0.105,0.00,0.00,0.00,0.432,3.8,104,0.59
+80.15,signal,shed,telemetry,1,0,deadline risk: slack trend,0.80,0.80,0.00,0.401,13.8,104,0.79
+80.20,signal,shed,infotainment,2,1,deadline risk: slack trend,1.00,1.00,0.00,0.335,23.8,104,0.83
+80.20,signal,contain,optional->core3,0,1,deadline risk: slack trend,1.00,1.00,0.00,0.335,23.8,104,0.83
+80.25,signal,shed,cabin_ai,3,2,deadline risk: slack trend,1.00,1.00,0.00,0.324,13.7,104,0.60
+80.30,signal,shed,cabin_ai,2,1,deadline risk: slack trend,0.93,0.93,0.00,0.377,3.7,104,0.28
+80.40,signal,release,optional->core3,1,0,risk low for a stable period,0.00,0.00,0.00,0.481,3.9,104,0.27
+80.60,signal,learn,cabin_ai,1,1,interference k 0.105 -> 0.303,0.00,0.00,0.00,0.569,3.9,104,0.31
+81.35,signal,restore,infotainment,1,2,risk low for a stable period,0.00,0.00,0.00,0.542,13.9,104,0.46
+81.65,signal,learn,infotainment,2,2,interference k 0.262 -> 0.252,0.00,0.00,0.00,0.485,14.9,104,0.30
+82.35,signal,restore,telemetry,0,1,risk low for a stable period,0.00,0.00,0.00,0.494,14.9,104,0.60
+82.65,signal,learn,telemetry,1,1,interference k 0.311 -> 0.268,0.00,0.00,0.00,0.460,14.9,104,0.45
