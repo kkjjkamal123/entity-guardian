@@ -1,10 +1,10 @@
-<img src="docs/devpost/logo.png" width="96" alt="ENTITY Guardian logo">
+<p align="center"><img src="docs/devpost/logo.png" width="120" alt="ENTITY Guardian logo"></p>
 
-# ENTITY Guardian
+<h1 align="center">ENTITY Guardian</h1>
 
-**Predictive runtime protection for software-defined vehicles on QNX 8.0, with an independent STM32 safety controller.**
+<p align="center"><b>Predictive runtime protection for software-defined vehicles on QNX 8.0, with an independent STM32 safety controller.</b></p>
 
-Category: Automotive & Mobility · Target: Raspberry Pi 5 running QNX 8.0 · Safety MCU: STM32 (F/G series)
+<p align="center">Automotive &amp; Mobility · Raspberry Pi 5 running QNX 8.0 · STM32 NUCLEO-G474RE safety node</p>
 
 ---
 
